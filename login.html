@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - VIAVOZ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header padrão opcional (se quiser manter a barra fixa) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="Imagens/logo.png" alt="Logo VIAVOZ" class="brand-logo">
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="quemsomos.html" class="nav-link">Quem Somos</a>
+        <a href="prioridades.html" class="nav-link">Prioridades</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Área central do login -->
+  <main class="auth-wrap">
+    <div class="login-card">
+      <div class="login-brand">
+        <img src="Imagens/logo.png" alt="VIAVOZ">
+      </div>
+      <h1 class="login-title">Acesse sua conta</h1>
+
+      <!-- Exemplo de feedback (opcional). Renderize via PHP se houver erro -->
+      <!-- <div class="alert alert-error">E-mail ou senha inválidos.</div> -->
+
+      <form action="login.php" method="POST" autocomplete="on" novalidate>
+        <div class="form-row">
+          <label for="email">E-mail</label>
+          <input id="email" type="email" name="email" placeholder="seuemail@viavoz.com" required>
+        </div>
+
+        <div class="form-row">
+          <label for="senha">Senha</label>
+          <input id="senha" type="password" name="senha" placeholder="••••••••" required>
+        </div>
+
+        <div class="login-actions">
+          <button type="submit" class="btn btn-primary btn-full">Entrar</button>
+          <!-- Se quiser um link de suporte -->
+          <!-- <a class="btn btn-outline btn-full" href="mailto:suporte@viavoz.com">Falar com o suporte</a> -->
+        </div>
+      </form>
+
+      <p class="login-meta">Não tem acesso? Peça ao <strong>administrador</strong> para criar sua conta.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> VIAVOZ Projetos LTDA</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
